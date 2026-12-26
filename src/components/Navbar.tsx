@@ -8,6 +8,7 @@ const navLinks = [
   { label: "Mission", href: "#mission" },
   { label: "Impact", href: "#impact" },
   { label: "Plans", href: "#plans" },
+  { label: "CVA 1.0 Bootcamp", href: "/bootcamp" },
   { label: "Announcements & Events", href: "#announcements" },
   { label: "Partners", href: "#partners" },
   { label: "Get Involved", href: "#get-involved" },
