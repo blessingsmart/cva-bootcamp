@@ -82,7 +82,7 @@ Computer Vision Africa (CVA)
     image: "/events/cva-1-0-sponsors.jpg",
     ctaLabel: "Partner With Us",
     ctaHref: "#contact",
-  },,
+  },
   {
     id: "ann-1",
     tag: "Bootcamp",
@@ -118,7 +118,7 @@ Big thank you to our sponsors iClearer and MealLensAI.`,
     ctaLabel: "Register Before Jan 21, 2027",
     ctaHref: "https://lnkd.in/dFKQ7nnr",
     external: true,
-  },,
+  },
   {
     id: "ann-2",
     tag: "Milestone",
@@ -158,7 +158,7 @@ Computer Vision Africa (CVA) 🚀
     ctaLabel: "Register Now",
     ctaHref: "https://forms.gle/NWeiZxiYfGhGkbpc6",
     external: true,
-  },,
+  },
 ];
 
 const WHATSAPP_COMMUNITY_URL =
